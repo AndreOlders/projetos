@@ -1,2 +1,11 @@
 Duna: messias de duna
 Duna: filhos de duna
+
+
+// esta alteracao apenas aparecera na branch TESTE
+
+Livros de auto desenvolvimento:
+Habitos Atomicos - James Clear
+Rapido e devagar - Daniel Kahneman
+
+
